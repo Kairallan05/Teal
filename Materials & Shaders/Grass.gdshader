@@ -36,7 +36,7 @@ void vertex()
 	float flutter = sin(TIME * 20.0 + world_pos.x) * 0.01;
 	float gust_push = (gust_mask * gust_strength) + (gust_mask * flutter);
 
-    v_wind_intensity = gust_mask;
+	v_wind_intensity = gust_mask;
 	
 	float height = 1.0 - UV.y;
 	float bend_strength = pow(height, 1.0);

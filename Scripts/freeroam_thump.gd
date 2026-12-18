@@ -15,7 +15,7 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	navigation_agent_3d.target_position = player.global_position
-	
+
 
 func _physics_process(delta: float) -> void:
 	var next_path = navigation_agent_3d.get_next_path_position()
